@@ -2,7 +2,7 @@ This page describes a set of labels and associated colors for use in GitHub proj
 
 | Label            | Color       | Default | Description |
 | :--------------- | :---------: | :-----: | :---------- |
-| backport         | #XXXXXX     | N       | XXX |
+| backport         | #ff9292     | N       | XXX |
 | bug              | #fc2929     | Y       | XXX |
 | duplicate        | #cccccc     | Y       | XXX |
 | enhancement      | #84b6eb     | Y       | XXX |
