@@ -15,4 +15,4 @@ This page describes a set of labels and associated colors for use in GitHub proj
 | priority/low     | #fbe68e     | N       |  |
 | priority/medium  | #fbda53     | N       |  |
 | question         | #cc317c     | Y       |  |
-| wontfix          | #ffffff     | Y       | XXX |
+| wontfix          | #ffffff     | Y       |  |
