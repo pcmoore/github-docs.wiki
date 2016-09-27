@@ -1,4 +1,4 @@
-This page describes a set of labels and associated colors for use in GitHub projects.
+This page describes a set of default labels and associated colors for use in GitHub projects.
 
 | Label            | Color       | Default | Description |
 | :--------------- | :---------: | :-----: | :---------- |
