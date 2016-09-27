@@ -1,19 +1,18 @@
 This page describes a set of labels and associated colors for use in GitHub projects.
 
-| Label            | Color   | Description |
-| ---------------- | ------- | ----------- |
-| duplicate        | #XXXXXX | XXX |
-| bug              | #XXXXXX | XXX |
-| enhancement      | #XXXXXX | XXX |
-| backport         | #XXXXXX | XXX |
-| question         | #XXXXXX | XXX |
-| invalid          | #XXXXXX | XXX |
-| wontfix          | #XXXXXX | XXX |
-| priority/low     | #XXXXXX | XXX |
-| priority/medium  | #XXXXXX | XXX |
-| priority/high    | #XXXXXX | XXX |
-| pending/info     | #XXXXXX | XXX |
-| pending/review   | #XXXXXX | XXX |
-| pending/revision | #XXXXXX | XXX |
-
-
+| Label            | Color       | Default | Description |
+| :--------------- | :---------: | :-----: | :---------- |
+| backport         | #XXXXXX     | N       | XXX |
+| bug              | #fc2929     | Y       | XXX |
+| duplicate        | #cccccc     | Y       | XXX |
+| enhancement      | #84b6eb     | Y       | XXX |
+| ~~help wanted~~  | ~~#159818~~ | ~~Y~~   | ~~REMOVE~~ |
+| invalid          | #e6e6e6     | Y       | XXX |
+| pending/info     | #XXXXXX     | N       | XXX |
+| pending/review   | #XXXXXX     | N       | XXX |
+| pending/revision | #XXXXXX     | N       | XXX |
+| priority/high    | #XXXXXX     | N       | XXX |
+| priority/low     | #XXXXXX     | N       | XXX |
+| priority/medium  | #XXXXXX     | N       | XXX |
+| question         | #cc317c     | Y       | XXX |
+| wontfix          | #ffffff     | Y       | XXX |
