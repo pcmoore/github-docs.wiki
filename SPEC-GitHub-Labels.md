@@ -16,6 +16,9 @@ This page describes a set of labels and associated colors for use in GitHub proj
 | priority/high      | #FBCA04     | N       | High priority |
 | priority/low       | #FBE68E     | N       | Low priority |
 | priority/medium    | #FBDA53     | N       | Medium priority |
+| difficulty/high    | #0E8A16     | N       | High difficulty |
+| difficulty/low     | #0E8A16     | N       | Low difficulty |
+| difficulty/medium  | #0E8A16     | N       | Medium difficult |
 | question           | #CC317C     | Y       | Question |
 | wontfix            | #FFFFFF     | Y       | The issue/PR will not be fixed |
 
